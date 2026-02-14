@@ -1,0 +1,38 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="pt-BR">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pesquisa culturama</title>
+</head>
+<body>
+    <header>
+        <h1>pesquisa online</h1>
+    </header>
+    <section>
+        <form action=""method="get">
+
+            <!-- DADOS PESSOAIS -->
+            <label for="userName">Nome</label>
+            <input type="text" name="userName" required>
+             
+            <Label for="age">idade</Label>
+            <input type="number"name="age" min="12" max="100" required>
+
+            <label for="birthDate">Data de nascimento</label>
+            <input type="date" name="birthDate">
+        
+            <label for="userEmail">email</label>
+            <input type="email" name="userEmail" required>
+
+            <label for="userPhoneNumber">fone</label>
+            <input type="userNumber" pattern="{0-9}[11]" placeholder="DDD + número sem espaço ou hífen">
+
+
+            <button type="submit">enviar</button>
+        </form>
+    </section>
+</body>
+</html>
+
+
